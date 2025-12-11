@@ -188,7 +188,7 @@ mysql -u root -p < backup.sql
    (дата обращения: 09.12.2025)
 
 6. Хабр. Оптимизация производительности MySQL.  
-   URL: https://habr.com/ru/post/  
+   URL: [https://habr.com/ru/post/ ](https://habr.com/ru/companies/1cloud/articles/261741/) 
    (дата обращения: 10.12.2025)
 
 7. Шварц Б., Зайцева П. High Performance MySQL. 4-е изд. O’Reilly Media, 2021.  
